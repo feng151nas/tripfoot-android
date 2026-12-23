@@ -81,7 +81,7 @@ public class Exporter {
                         .append(r.alt != -1 ? f1(r.alt) : "").append(',')
                         .append(r.spd >= 0 ? f1(r.spd) : "").append(',');
             } else {
-                sb.append(",,,,, ".substring(0, 0));
+                sb.append(",,,,,");    // 纬度 经度 精度 海拔 速度 城市 6 个空列
             }
             sb.append(esc(r.city)).append(',')
                     .append(esc(r.addr)).append(',')
