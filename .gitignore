@@ -1,0 +1,6 @@
+# 构建中间产物与签名密钥，不入库
+build/
+*.keystore
+*.jks
+*.apk
+*.idsig
