@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">行程足迹</string>
+    <string name="title">行程足迹</string>
+    <string name="subtitle">被动记录 · 每 3 小时一次 · 数据只存本机 · 无后台常驻进程</string>
+    <string name="btn_now">立即记录一次</string>
+    <string name="btn_csv">导出明细CSV</string>
+    <string name="btn_month">导出月度汇总</string>
+    <string name="btn_gpx">导出GPX轨迹</string>
+    <string name="btn_perm_fg">授予前台定位</string>
+    <string name="btn_perm_bg">授予后台定位</string>
+    <string name="btn_battery">电池优化白名单</string>
+    <string name="btn_exact">精确闹钟授权</string>
+    <string name="btn_home">设为常驻地</string>
+    <string name="btn_clear_home">清除常驻地</string>
+    <string name="btn_clear">清空全部记录</string>
+    <string name="recent_title">最近 20 条记录</string>
+    <string name="tips">首次使用：①授予前台定位 → ②授予后台定位（选“始终允许”）→ ③点“电池优化白名单”选“不限制” → ④（可选）精确闹钟授权 → ⑤点“立即记录一次”验证。之后无需任何操作。国产手机还需在“自启动/后台管理”里允许本应用后台运行。</string>
+</resources>
